@@ -1,0 +1,5 @@
+{"title":"Kiểm tra 15 phút","description":"Môn Toán","quiz":true,"items":[
+ {"type":"short","title":"Họ và tên","required":true},
+ {"type":"radio","title":"2 + 2 = ?","options":["3","4","5"],"answer":"4","points":1,"feedback":"2 + 2 = 4","required":true},
+ {"type":"checkbox","title":"Chọn số chẵn","options":["1","2","3","4"],"answer":["2","4"],"points":2}
+]}

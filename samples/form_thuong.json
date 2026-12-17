@@ -1,0 +1,10 @@
+{"title":"Khảo sát","items":[
+ {"type":"dropdown","title":"Lớp","options":["10","11","12"]},
+ {"type":"scale","title":"Mức hài lòng","low":1,"high":5,"lowLabel":"Kém","highLabel":"Tốt"},
+ {"type":"section","title":"Phần 2"},
+ {"type":"radio_grid","title":"Đánh giá","rows":["Nội dung","Thời lượng"],"options":["Tốt","Chưa tốt"]},
+ {"type":"rating","title":"Chấm sao","high":5},
+ {"type":"date","title":"Ngày"},
+ {"type":"time","title":"Giờ"},
+ {"type":"paragraph","title":"Góp ý"}
+]}
